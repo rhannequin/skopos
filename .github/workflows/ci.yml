@@ -67,7 +67,7 @@ jobs:
           bundler-cache: true
 
       - name: Cache the ephemeris
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: storage/ephemerides
           key: ephemeris-inpop21a
