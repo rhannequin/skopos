@@ -23,7 +23,7 @@ gem "jbuilder"
 gem "astronoby", "~> 0.12"
 
 # CSV export, no longer a default gem since Ruby 3.4
-gem "csv", "~> 3.3"
+gem "csv", "~> 3.4"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
